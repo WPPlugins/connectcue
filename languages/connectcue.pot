@@ -1,0 +1,554 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: ConnectCue 2.1.2\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-23 00:00+0700\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Domain: connectcue\n"
+
+#: admin/views/settings.php:42
+msgid "0 is recommended for offline notices."
+msgstr ""
+
+#: admin/views/settings.php:56
+msgid "Accent"
+msgstr ""
+
+#: admin/views/dashboard.php:80
+msgid "Accessible UI"
+msgstr ""
+
+#: admin/views/dashboard.php:30
+msgid "Active"
+msgstr ""
+
+#: admin/class-admin.php:158
+msgid "Active theme"
+msgstr ""
+
+#: admin/views/system.php:30
+msgid "Admin assets are isolated"
+msgstr ""
+
+#: admin/views/settings.php:28
+msgid "Advanced"
+msgstr ""
+
+#: admin/views/settings.php:110
+msgid "Advanced verification"
+msgstr ""
+
+#: admin/views/settings.php:38
+msgid "Allow dismissal"
+msgstr ""
+
+#: admin/views/settings.php:50
+msgid "Animation"
+msgstr ""
+
+#: admin/views/settings.php:26 admin/views/settings.php:47
+msgid "Appearance"
+msgstr ""
+
+#: admin/views/dashboard.php:80
+msgid "ARIA live status, keyboard controls and reduced-motion support."
+msgstr ""
+
+#: admin/views/settings.php:53
+msgid "Border radius (px)"
+msgstr ""
+
+#: admin/views/dashboard.php:38
+msgid "Browser events"
+msgstr ""
+
+#: admin/views/settings.php:110
+msgid "Browser online/offline events are the default. Enable periodic verification only when your use case requires server reachability checks."
+msgstr ""
+
+#: admin/views/dashboard.php:75
+msgid "Built for commercial distribution"
+msgstr ""
+
+#: admin/views/settings.php:122
+msgid "Changes apply immediately after saving."
+msgstr ""
+
+#: admin/views/settings.php:113
+msgid "Check interval (seconds)"
+msgstr ""
+
+#: includes/class-options.php:49
+msgid "Check your connection. We will keep monitoring it."
+msgstr ""
+
+#: admin/views/settings.php:69 admin/views/dashboard.php:63
+msgid "Checking"
+msgstr ""
+
+#: includes/class-options.php:53
+msgid "Checking again in %s seconds"
+msgstr ""
+
+#: includes/class-options.php:50
+msgid "Checking connection"
+msgstr ""
+
+#: admin/views/settings.php:95
+msgid "Checking message"
+msgstr ""
+
+#: admin/views/settings.php:94
+msgid "Checking title"
+msgstr ""
+
+#: admin/views/settings.php:33
+msgid "Choose when the detector appears and who sees it."
+msgstr ""
+
+#: includes/class-frontend.php:114
+msgid "Close"
+msgstr ""
+
+#: admin/views/dashboard.php:23
+msgid "Commercial Edition"
+msgstr ""
+
+#: admin/views/system.php:18
+msgid "Compatibility checks"
+msgstr ""
+
+#: admin/views/dashboard.php:16
+msgid "Configure detector"
+msgstr ""
+
+#: includes/class-options.php:51
+msgid "Confirming that the internet is available."
+msgstr ""
+
+#: admin/views/system.php:26
+msgid "Conflict prevention"
+msgstr ""
+
+#: admin/views/dashboard.php:77
+msgid "Conflict-isolated"
+msgstr ""
+
+#: admin/class-admin.php:29 admin/class-admin.php:30 admin/views/settings.php:16 admin/views/dashboard.php:12
+msgid "ConnectCue"
+msgstr ""
+
+#: includes/class-activator.php:57
+msgid "ConnectCue requires PHP %s or newer."
+msgstr ""
+
+#: includes/class-activator.php:68
+msgid "ConnectCue requires WordPress %s or newer."
+msgstr ""
+
+#: admin/views/dashboard.php:13
+msgid "Connection status, without the server load."
+msgstr ""
+
+#: admin/views/system.php:29
+msgid "Connectivity changes use native browser events; optional checks are rate-limited."
+msgstr ""
+
+#: admin/views/settings.php:16
+msgid "Control behavior, appearance, messaging and verification from one validated settings object."
+msgstr ""
+
+#: admin/views/system.php:15
+msgid "Copy report"
+msgstr ""
+
+#: admin/views/settings.php:77
+msgid "Custom active"
+msgstr ""
+
+#: admin/views/settings.php:116
+msgid "Custom health-check URL"
+msgstr ""
+
+#: admin/views/settings.php:79
+msgid "Custom SVG"
+msgstr ""
+
+#: admin/views/settings.php:62
+msgid "Custom toaster icons"
+msgstr ""
+
+#: admin/class-admin.php:40 admin/class-admin.php:41
+msgid "Dashboard"
+msgstr ""
+
+#: admin/views/system.php:30
+msgid "Dashboard CSS and JavaScript only load on this plugin’s pages."
+msgstr ""
+
+#: admin/views/settings.php:117
+msgid "Debug logging"
+msgstr ""
+
+#: admin/views/dashboard.php:14
+msgid "Deliver fast, accessible online and offline notifications using a dependency-free frontend runtime."
+msgstr ""
+
+#: admin/views/dashboard.php:29
+msgid "Detector"
+msgstr ""
+
+#: admin/views/system.php:15
+msgid "Diagnostics"
+msgstr ""
+
+#: admin/views/dashboard.php:30
+msgid "Disabled"
+msgstr ""
+
+#: includes/class-frontend.php:114
+msgid "Dismiss connection notification"
+msgstr ""
+
+#: admin/views/settings.php:35
+msgid "Display a status notification when a page first loads."
+msgstr ""
+
+#: admin/views/settings.php:39
+msgid "Do not load the frontend detector for logged-in users who can manage options."
+msgstr ""
+
+#: admin/views/settings.php:34
+msgid "Enable detector"
+msgstr ""
+
+#: admin/views/settings.php:111
+msgid "Enable health checks"
+msgstr ""
+
+#: admin/class-admin.php:149
+msgid "Enabled"
+msgstr ""
+
+#: admin/views/system.php:18
+msgid "Environment"
+msgstr ""
+
+#: admin/views/system.php:29
+msgid "Event-driven detection"
+msgstr ""
+
+#: admin/views/settings.php:39
+msgid "Exclude administrators"
+msgstr ""
+
+#: admin/views/settings.php:25
+msgid "General"
+msgstr ""
+
+#: admin/views/settings.php:33
+msgid "General behavior"
+msgstr ""
+
+#: admin/views/dashboard.php:38
+msgid "Health check"
+msgstr ""
+
+#: admin/class-admin.php:153
+msgid "Health endpoint"
+msgstr ""
+
+#: admin/class-admin.php:148
+msgid "HTTPS"
+msgstr ""
+
+#: admin/views/settings.php:62
+msgid "Icon system"
+msgstr ""
+
+#: admin/views/settings.php:88
+msgid "Keep messages concise so visitors can understand the status immediately."
+msgstr ""
+
+#: admin/views/settings.php:116
+msgid "Leave empty to use the built-in REST endpoint. A same-origin URL is recommended to avoid CORS failures."
+msgstr ""
+
+#: admin/views/dashboard.php:49
+msgid "Live preview"
+msgstr ""
+
+#: admin/views/settings.php:34
+msgid "Load the connection notifier on public frontend pages."
+msgstr ""
+
+#: admin/views/dashboard.php:78
+msgid "Low overhead"
+msgstr ""
+
+#: admin/views/settings.php:52
+msgid "Maximum width (px)"
+msgstr ""
+
+#: admin/views/settings.php:27
+msgid "Messages"
+msgstr ""
+
+#: admin/class-admin.php:163
+msgid "Multisite"
+msgstr ""
+
+#: admin/views/dashboard.php:77
+msgid "Namespaced PHP, unique asset handles, scoped CSS and one frontend global."
+msgstr ""
+
+#: admin/class-admin.php:164
+msgid "No"
+msgstr ""
+
+#: admin/views/system.php:28
+msgid "No frontend dependency chain"
+msgstr ""
+
+#: admin/views/dashboard.php:78
+msgid "No jQuery, no bundled libraries and no aggressive AJAX polling."
+msgstr ""
+
+#: admin/class-admin.php:149
+msgid "Not detected"
+msgstr ""
+
+#: admin/views/settings.php:88
+msgid "Notification copy"
+msgstr ""
+
+#: admin/views/dashboard.php:49
+msgid "Notification states"
+msgstr ""
+
+#: admin/views/settings.php:37
+msgid "Notify visitors when connectivity is lost."
+msgstr ""
+
+#: admin/views/settings.php:36
+msgid "Notify visitors when connectivity is restored."
+msgstr ""
+
+#: admin/views/settings.php:56 admin/views/settings.php:68 admin/views/dashboard.php:62
+msgid "Offline"
+msgstr ""
+
+#: admin/views/settings.php:42
+msgid "Offline auto-hide (ms)"
+msgstr ""
+
+#: admin/views/settings.php:93
+msgid "Offline message"
+msgstr ""
+
+#: admin/views/settings.php:92
+msgid "Offline title"
+msgstr ""
+
+#: admin/views/settings.php:56 admin/views/settings.php:67 admin/views/dashboard.php:61
+msgid "Online"
+msgstr ""
+
+#: admin/views/settings.php:41
+msgid "Online auto-hide (ms)"
+msgstr ""
+
+#: admin/views/settings.php:91
+msgid "Online message"
+msgstr ""
+
+#: admin/views/settings.php:90
+msgid "Online title"
+msgstr ""
+
+#: admin/views/settings.php:63
+msgid "Paste a custom inline SVG for any status. Leave a field empty to use the premium built-in icon. SVG markup is sanitized before it is saved."
+msgstr ""
+
+#: admin/views/settings.php:118
+msgid "Permanently delete ConnectCue settings when this plugin is deleted. Settings from older plugins are never deleted."
+msgstr ""
+
+#: admin/class-admin.php:143
+msgid "PHP version"
+msgstr ""
+
+#: includes/class-activator.php:60 includes/class-activator.php:71
+msgid "Plugin activation failed"
+msgstr ""
+
+#: admin/views/dashboard.php:41
+msgid "Position"
+msgstr ""
+
+#: admin/views/settings.php:77
+msgid "Premium default"
+msgstr ""
+
+#: admin/views/dashboard.php:75
+msgid "Production readiness"
+msgstr ""
+
+#: admin/views/settings.php:122
+msgid "Ready to publish?"
+msgstr ""
+
+#: admin/views/settings.php:118
+msgid "Remove data on uninstall"
+msgstr ""
+
+#: admin/views/settings.php:114
+msgid "Request timeout (seconds)"
+msgstr ""
+
+#: admin/views/settings.php:96
+msgid "Retry text"
+msgstr ""
+
+#: admin/views/system.php:15
+msgid "Review the environment before distributing or troubleshooting the plugin."
+msgstr ""
+
+#: admin/views/dashboard.php:33
+msgid "Runtime"
+msgstr ""
+
+#: admin/views/system.php:26
+msgid "Runtime profile"
+msgstr ""
+
+#: admin/views/settings.php:123
+msgid "Save changes"
+msgstr ""
+
+#: admin/views/settings.php:49
+msgid "Screen position"
+msgstr ""
+
+#: admin/views/dashboard.php:79
+msgid "Secure settings"
+msgstr ""
+
+#: admin/class-admin.php:49 admin/class-admin.php:50 includes/class-plugin.php:112 admin/views/settings.php:16
+msgid "Settings"
+msgstr ""
+
+#: admin/views/dashboard.php:79
+msgid "Settings API validation, capability checks and escaped output."
+msgstr ""
+
+#: admin/views/settings.php:24
+msgid "Settings sections"
+msgstr ""
+
+#: admin/views/settings.php:38
+msgid "Show a close button. A new status change displays the notice again."
+msgstr ""
+
+#: admin/views/settings.php:35
+msgid "Show initial status"
+msgstr ""
+
+#: admin/views/settings.php:37
+msgid "Show offline notifications"
+msgstr ""
+
+#: admin/views/settings.php:36
+msgid "Show online notifications"
+msgstr ""
+
+#: admin/views/settings.php:51
+msgid "Skin"
+msgstr ""
+
+#: admin/views/settings.php:56
+msgid "Surface"
+msgstr ""
+
+#: admin/class-admin.php:58 admin/class-admin.php:59
+msgid "System Status"
+msgstr ""
+
+#: admin/views/system.php:15
+msgid "System status"
+msgstr ""
+
+#: admin/views/settings.php:56
+msgid "Text"
+msgstr ""
+
+#: admin/views/system.php:28
+msgid "The public script does not require jQuery or third-party packages."
+msgstr ""
+
+#: admin/views/settings.php:81
+msgid "Tip: use currentColor for fill or stroke so the icon follows the toaster status color."
+msgstr ""
+
+#: admin/views/settings.php:102
+msgid "Use %s where the remaining seconds should appear."
+msgstr ""
+
+#: admin/views/settings.php:41
+msgid "Use 0 to keep it visible."
+msgstr ""
+
+#: admin/views/settings.php:47
+msgid "Use scoped design controls that do not override theme or plugin styles."
+msgstr ""
+
+#: admin/views/dashboard.php:34
+msgid "Vanilla JavaScript"
+msgstr ""
+
+#: admin/views/dashboard.php:37
+msgid "Verification"
+msgstr ""
+
+#: admin/views/settings.php:111
+msgid "Verify connectivity against a low-frequency endpoint. Minimum interval is 15 seconds."
+msgstr ""
+
+#: admin/views/dashboard.php:17
+msgid "View system status"
+msgstr ""
+
+#: admin/class-admin.php:138
+msgid "WordPress version"
+msgstr ""
+
+#: admin/views/settings.php:117
+msgid "Write connection state changes to the browser console."
+msgstr ""
+
+#: admin/class-admin.php:164
+msgid "Yes"
+msgstr ""
+
+#: includes/class-options.php:46
+msgid "You are back online"
+msgstr ""
+
+#: includes/class-options.php:48
+msgid "You are offline"
+msgstr ""
+
+#: admin/class-admin.php:123
+msgid "You do not have permission to access this page."
+msgstr ""
+
+#: includes/class-options.php:47
+msgid "Your internet connection has been restored."
+msgstr ""
+
+
+#: admin/views/system.php
+msgid "Copied"
+msgstr ""
